@@ -1,0 +1,80 @@
+{
+  "name": "Example BE10 Reading Test",
+  "topics": "Topic",
+  "stages": {
+    "stage1": {
+      "time": 960,
+      "questions": [
+        {
+          "q": "Question prompt?",
+          "para": "Passage text...",
+          "options": {
+            "A": "Option A",
+            "B": "Option B",
+            "C": "Option C",
+            "D": "Option D"
+          },
+          "answer": "A",
+          "explain": "Explanation"
+        }
+      ]
+    },
+    "stage2": {
+      "time": 480,
+      "title": "Article title",
+      "sections": {
+        "A": "Section A"
+      },
+      "headings": {
+        "i": "Heading 1"
+      },
+      "answers": {
+        "A": "i"
+      },
+      "explanations": {
+        "A": "Explanation"
+      }
+    },
+    "stage3": {
+      "time": 660,
+      "title": "Article title",
+      "sections": {
+        "A": "Section A"
+      },
+      "statements": [
+        {
+          "text": "Statement",
+          "answer": "A",
+          "explain": "Explanation"
+        }
+      ]
+    },
+    "stage4": {
+      "time": 840,
+      "title": "Article",
+      "segments": [
+        {
+          "t": "text",
+          "c": "Text before gap"
+        },
+        {
+          "t": "gap",
+          "n": 1
+        },
+        {
+          "t": "text",
+          "c": "Text after gap"
+        }
+      ],
+      "options": {
+        "A": "Paragraph option"
+      },
+      "answers": {
+        "1": "A"
+      },
+      "explanations": {
+        "1": "Explanation"
+      }
+    }
+  }
+}
